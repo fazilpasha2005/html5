@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <canvas  id ='c' width="300" height="150"></canvas>
+    <script>
+        const x=document.getElementById("c").getContext("2d");
+        x.fillStyle="red";
+        x.fillRect(20,20,120,80);
+        x.beginPath();
+        x.arc(220,60,40,0,2*Math.PI);
+        x.stroke();
+    </script>
+</body>
+</html>
